@@ -1,3 +1,7 @@
+package com.campus.shop.app;
+
+import com.campus.shop.model.Date;
+
 // Lab 3 - Task 4: move this file to src/com/campus/shop/app/
 public class StoreReport {
     String storeName;
